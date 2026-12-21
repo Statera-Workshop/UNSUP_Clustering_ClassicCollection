@@ -1,0 +1,17 @@
+{
+ "name": "uc_clu_affinity_propagation",
+ "group": "UNSUP_C",
+ "stage": "S-fit",
+ "verdict": "pass",
+ "reason": "NMI above random assignment + 0.05",
+ "metric": "NMI",
+ "value": 0.5615,
+ "chance": 0.2335,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.003,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-21 13:36",
+ "notes": "Affinity Propagation (Frey & Dueck 2007), damping 0.9, median preference; 2988 crops, 226 clusters found, ACC 0.200, noise points 0; seed 777"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "uc_clu_fuzzy_cmeans",
+ "group": "UNSUP_C",
+ "stage": "S-fit",
+ "verdict": "pass",
+ "reason": "NMI above random assignment + 0.05",
+ "metric": "NMI",
+ "value": 0.0714,
+ "chance": 0.0091,
+ "first10_loss": 458.92969,
+ "last10_loss": 432.91194,
+ "gpu_h": 0.001,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-21 13:36",
+ "notes": "Fuzzy C-Means (Bezdek 1981), m = 2, 36 clusters, 150 iterations, hard label = argmax membership; 2988 crops, 4 clusters found, ACC 0.049, noise points 0; seed 777"
+}

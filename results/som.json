@@ -1,0 +1,17 @@
+{
+ "name": "uc_clu_som",
+ "group": "UNSUP_C",
+ "stage": "S-fit",
+ "verdict": "pass",
+ "reason": "NMI above random assignment + 0.05",
+ "metric": "NMI",
+ "value": 0.4965,
+ "chance": 0.0651,
+ "first10_loss": 2.06027,
+ "last10_loss": 1.5373,
+ "gpu_h": 0.0,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-21 13:36",
+ "notes": "Self-Organizing Map (Kohonen 1982), 6 x 6 grid, 20 epochs, Gaussian neighbourhood decaying 3 -> 0.5; 2988 crops, 36 clusters found, ACC 0.355, noise points 0; seed 777"
+}
